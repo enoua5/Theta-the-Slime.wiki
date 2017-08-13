@@ -26,7 +26,8 @@ Additionally, once a feature is added to this page, it must also be added to the
 Once the feature is finished and pushed into the main branch, it is to be removed from both the Future Features page and the todo list.
 
 The changelog (Theta-the-Slime/GameElements/data/changelog.js) must then be updated. The update summary will be added to the top of the string in this format:  
-`<h3 class='menutext' style='text-align: left; margin-left: 10px'>version [version number here]<br>\
+```
+<h3 class='menutext' style='text-align: left; margin-left: 10px'>version [version number here]<br>\
 Started [3 character month] [date], [year]<br>\
 Released [3 character month] [date], [year]<br>\
 - Major changes:<br>\
@@ -34,9 +35,9 @@ Released [3 character month] [date], [year]<br>\
 - Minor changes:<br>\
 - - [list all minor changes]<br>\
 - Bugfixes:<br>\
-- - Fixed loop playing over intro<br>\
 - - [list all bug fixes]<br>\
-</h3><hr>\`  
+</h3><hr>\
+```  
 Refer to changelog.js for more clarity.
 
 ## The pages
