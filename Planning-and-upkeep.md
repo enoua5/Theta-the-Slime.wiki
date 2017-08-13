@@ -42,4 +42,5 @@ Refer to changelog.js for more clarity.
 
 ## The pages
 [Proposals](https://github.com/enoua5/Theta-the-Slime/wiki/Proposals)
-[Future Features]()
+
+[Future Features](https://github.com/enoua5/Theta-the-Slime/wiki/Future-Features)
